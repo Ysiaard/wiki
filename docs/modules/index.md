@@ -2,4 +2,4 @@
 
 | Module | Sujet | Statut |
 |---|---|---|
-| [Module 1](module-1.md) | Exemple de page | ✅ |
+| [Module 1](01-exemple.md) | Exemple de page | ✅ |

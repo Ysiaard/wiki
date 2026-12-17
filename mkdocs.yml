@@ -11,6 +11,7 @@ theme:
     - navigation.sections
     - navigation.top
     - navigation.indexes
+    - navigation.expand
     - search.suggest
     - search.highlight
     - content.code.copy
@@ -47,9 +48,3 @@ markdown_extensions:
   - toc:
       permalink: true
 
-nav:
-  - Accueil: index.md
-  - Modules:
-      - modules/index.md
-      - "Module 1 – Exemple": modules/module-1.md
-  - Guide d'édition: guide.md

@@ -8,11 +8,14 @@ Le site s'ouvre sur <http://127.0.0.1:8000> et se met à jour à chaque enregist
 
 ## Ajouter une page
 
-1. Crée un fichier `.md` dans `docs/` (par exemple `docs/modules/module-2.md`).
-2. Ajoute-le dans la section `nav:` du fichier `mkdocs.yml` :
-   ```yaml
-   - "Module 2 – Mon sujet": modules/module-2.md
-   ```
+Crée simplement un fichier `.md` dans `docs/` ou un de ses dossiers (dans Obsidian : clic droit › *New note*).
+**Le menu du site se construit tout seul.**
+
+- **Nom affiché dans le menu** : c'est le premier titre de la page (`# Mon titre`).
+- **Ordre** : alphabétique selon le nom du fichier. Numérote-les pour choisir l'ordre :
+  `01-introduction.md`, `02-outils.md`, `03-exercices.md`…
+- **Nouvelle section** : crée un dossier (ex. `docs/ressources/`). Son nom devient le titre de la section.
+  Un fichier `index.md` dans le dossier sert de page d'accueil de la section.
 
 ## Ajouter une image
 
