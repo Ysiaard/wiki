@@ -21,14 +21,14 @@ theme:
     - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: custom
-      accent: indigo
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Passer en mode sombre
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: custom
-      accent: indigo
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Passer en mode clair

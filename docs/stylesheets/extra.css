@@ -1,7 +1,16 @@
-/* Couleur du bandeau du haut (et des onglets) */
-:root,
+/* Couleur principale du wiki : change uniquement les valeurs ci-dessous */
+:root > * {
+  --md-primary-fg-color: #495057;        /* bandeau du haut + onglets */
+  --md-primary-fg-color--light: #6c757d;
+  --md-primary-fg-color--dark: #343a40;
+  --md-accent-fg-color: #343a40;         /* survol des liens et boutons */
+  --md-accent-fg-color--transparent: rgba(73, 80, 87, 0.1);
+  --md-typeset-a-color: #495057;         /* liens dans les pages */
+}
+
+/* Mode sombre : même bandeau, liens plus clairs pour rester lisibles */
 [data-md-color-scheme="slate"] {
-  --md-primary-fg-color: #003049;
-  --md-primary-fg-color--light: #1a4a63;
-  --md-primary-fg-color--dark: #00202f;
+  --md-accent-fg-color: #dee2e6;
+  --md-accent-fg-color--transparent: rgba(222, 226, 230, 0.1);
+  --md-typeset-a-color: #ced4da;
 }
