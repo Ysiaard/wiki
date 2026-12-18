@@ -1,4 +1,4 @@
-# Bienvenue 👋
+# Salut 👋
 
 Ce wiki regroupe mes notes et supports de **formation**.
 
