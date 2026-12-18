@@ -1,0 +1,7 @@
+/* Couleur du bandeau du haut (et des onglets) */
+:root,
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #003049;
+  --md-primary-fg-color--light: #1a4a63;
+  --md-primary-fg-color--dark: #00202f;
+}

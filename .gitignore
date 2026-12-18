@@ -1,5 +1,5 @@
 .venv/
 site/
 .DS_Store
-.obsidian/workspace*.json
+**/.obsidian/workspace*.json
 .claude/
