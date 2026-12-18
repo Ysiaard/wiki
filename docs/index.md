@@ -2,7 +2,7 @@
 
 Ce wiki regroupe mes notes et supports de **formation**.
 
-- 📚 [Les modules](modules/index.md)
+- 📚 [Formation IA 2026](Formation-IA-2026/index.md)
 - ✍️ [Comment modifier ce wiki](guide.md)
 
 !!! tip "Astuce"
