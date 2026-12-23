@@ -27,6 +27,9 @@ theme:
 not_in_nav: |
   /guide.md
 
+hooks:
+  - hooks/menu.py
+
 plugins:
   - search:
       lang: fr
