@@ -5,6 +5,7 @@ site_description: Mes notes et supports de formation
 
 theme:
   name: material
+  custom_dir: overrides
   language: fr
   logo: images/logo.png
   favicon: images/logo.png
@@ -21,6 +22,10 @@ theme:
     scheme: default
     primary: custom
     accent: custom
+
+# Pages hors du menu (le guide s'ouvre avec le bouton (i) en haut à droite)
+not_in_nav: |
+  /guide.md
 
 plugins:
   - search:
