@@ -25,3 +25,24 @@
     display: none;
   }
 }
+
+/* Onglets du haut : bande claire, texte bleu foncé, page affichée en gras */
+.md-tabs {
+  background-color: #eaf1f7;
+  color: var(--wiki-titre);
+}
+.md-tabs__link {
+  opacity: 1;
+}
+.md-tabs__item--active {
+  box-shadow: inset 0 -0.15rem var(--wiki-titre);
+}
+.md-tabs__item--active .md-tabs__link {
+  font-weight: 700;
+}
+
+/* Menu de gauche : page affichée en bleu foncé et en gras */
+.md-nav--primary .md-nav__item .md-nav__link--active {
+  color: var(--wiki-titre);
+  font-weight: 700;
+}
