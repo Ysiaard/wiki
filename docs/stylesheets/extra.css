@@ -1,7 +1,27 @@
-/* Couleur du bandeau du haut (et des onglets) */
-:root,
-[data-md-color-scheme="slate"] {
-  --md-primary-fg-color: #003049;
+/* Couleurs du wiki : change uniquement les valeurs ci-dessous */
+:root > * {
+  --md-primary-fg-color: #003049;        /* bandeau du haut + onglets */
   --md-primary-fg-color--light: #1a4a63;
   --md-primary-fg-color--dark: #00202f;
+  --md-typeset-a-color: #1a73b5;         /* liens dans les pages */
+  --md-accent-fg-color: #0f5589;         /* survol des liens et boutons */
+  --md-accent-fg-color--transparent: rgba(26, 115, 181, 0.1);
+  --wiki-titre: #003049;                 /* titres des pages */
+}
+
+/* Titres en bleu foncé et en gras */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  color: var(--wiki-titre);
+  font-weight: 700;
+}
+
+/* Menu de gauche (ordinateur) : seulement Jour 1, Jour 2… sans leurs sous-pages */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav[data-md-level="2"],
+  .md-nav--primary .md-nav__item--nested .md-nav__item--nested > .md-nav__container > label {
+    display: none;
+  }
 }

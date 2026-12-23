@@ -13,25 +13,14 @@ theme:
     - navigation.sections
     - navigation.top
     - navigation.indexes
-    - navigation.expand
+    - navigation.path
     - search.suggest
     - search.highlight
     - content.code.copy
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: custom
-      accent: indigo
-      toggle:
-        icon: material/weather-night
-        name: Passer en mode sombre
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: custom
-      accent: indigo
-      toggle:
-        icon: material/weather-sunny
-        name: Passer en mode clair
+    scheme: default
+    primary: custom
+    accent: custom
 
 plugins:
   - search:
