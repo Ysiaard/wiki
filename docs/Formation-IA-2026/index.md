@@ -60,3 +60,7 @@ Cette formation ne demande aucune compétence en programmation. Elle vise la com
 | [IA en banque : cadre légal et risques](Jour-4/02-cadre-legal-risques.md) | FINMA, AI Act, protection des données (nLPD). |
 | [Cours « AI Fluency: Framework & Foundations »](Jour-4/03-ai-fluency.md) | Anthropic Academy, environ 3 à 4 h, gratuit, avec évaluation finale et certificat. |
 | [Fin de journée : certificat n°2, fiche et restitution](Jour-4/04-fin-de-journee.md) | Certificat n°2, fiche « Points de vigilance pour un projet IA à la BCVS » et préparation de la restitution. |
+
+## Pour aller plus loin
+
+- [Elements of AI](https://www.elementsofai.com) (Université d'Helsinki) : cours gratuit d'environ 30 h, disponible en français, avec certificat. [Mes notes](Elements-of-AI.md)
