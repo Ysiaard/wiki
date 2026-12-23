@@ -3,10 +3,16 @@
 NOMS = {"00 recap": "Récap"}
 
 
+def rang(e):
+    """Dans une section : page d'accueil, puis Jour 1, Jour 2…, puis le reste."""
+    if e.is_page:
+        return 0 if e.is_index else 2
+    return 1 if e.title.startswith("Jour") else 2
+
+
 def on_nav(nav, config, files):
     for item in nav.items:
         if item.is_section:
             item.title = NOMS.get(item.title.lower(), item.title)
-            # Dans une section : page d'accueil, puis dossiers (Jour 1…), puis pages seules
-            item.children.sort(key=lambda e: 0 if e.is_page and e.is_index else 1 if e.is_section else 2)
+            item.children.sort(key=rang)
     return nav

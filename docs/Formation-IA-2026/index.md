@@ -63,4 +63,4 @@ Cette formation ne demande aucune compétence en programmation. Elle vise la com
 
 ## Pour aller plus loin
 
-- [Elements of AI](https://www.elementsofai.com) (Université d'Helsinki) : cours gratuit d'environ 30 h, disponible en français, avec certificat. [Mes notes](Elements-of-AI.md)
+- [Elements of AI](https://www.elementsofai.com) (Université d'Helsinki) : cours gratuit d'environ 30 h, disponible en français, avec certificat. [Mes notes](Elements-of-AI/index.md)
