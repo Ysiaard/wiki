@@ -41,10 +41,10 @@ Le site en ligne se met à jour en 1 à 2 minutes.
 
 ## Aide-mémoire Markdown
 
-| Je veux… | J'écris… |
-|---|---|
-| Un titre | `## Titre` |
-| Du gras | `**gras**` |
-| Un lien | `[texte](https://...)` |
-| Une liste | `- élément` |
+| Je veux…   | J'écris…                                              |
+| ---------- | ----------------------------------------------------- |
+| Un titre   | `## Titre`                                            |
+| Du gras    | `**gras**`                                            |
+| Un lien    | `[texte](https://...)`                                |
+| Une liste  | `- élément`                                           |
 | Un encadré | `!!! note "Titre"` puis le texte indenté de 4 espaces |
