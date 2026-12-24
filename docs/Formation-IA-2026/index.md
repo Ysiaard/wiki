@@ -32,7 +32,6 @@ Cette formation ne demande aucune compétence en programmation. Elle vise la com
 | [Vidéo « Ce qui se cache derrière le fonctionnement de ChatGPT »](Jour-2/01-video-science-etonnante.md) | Science Étonnante, David Louapre, 27 min. Prédiction du mot suivant, entraînement et transformers. |
 | [Bonus : « Large Language Models explained briefly »](Jour-2/02-bonus-3blue1brown.md) | 3Blue1Brown, 8 min. Une des meilleures explications visuelles des LLM. |
 | [« LLM : qu'est-ce qu'un grand modèle de langage ? »](Jour-2/03-google-llm.md) | Google, cours d'initiation au Machine Learning. Les transformers et le mécanisme d'attention, pas à pas. |
-| [Fin de journée : fiche notions clés](Jour-2/05-fin-de-journee.md) | Fiche d'une page : tokens, paramètres, entraînement, fenêtre de contexte, hallucinations. |
 
 ### Jour 3 — Interroger ses propres documents avec l'IA (RAG)
 
