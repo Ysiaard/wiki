@@ -21,7 +21,6 @@ Cette formation ne demande aucune compétence en programmation. Elle vise la com
 | Élément | Description |
 |---|---|
 | [Cours « Objectif IA »](Jour-1/01-objectif-ia.md) | OpenClassrooms, Institut Montaigne. Environ 6 h, avec quiz et certificat de réussite gratuit. |
-| [Fin de journée : certificat n°1](Jour-1/02-fin-de-journee.md) | Obtenir le certificat de réussite « Objectif IA ». |
 
 ### Jour 2 — Comment fonctionne un grand modèle de langage (LLM)
 
@@ -57,7 +56,6 @@ Cette formation ne demande aucune compétence en programmation. Elle vise la com
 | [Les agents IA](Jour-4/01-agents-ia.md) | Des IA qui ne se contentent plus de répondre, mais qui agissent dans des outils. Google Cloud et IBM. |
 | [IA en banque : cadre légal et risques](Jour-4/02-cadre-legal-risques.md) | FINMA, AI Act, protection des données (nLPD). |
 | [Cours « AI Fluency: Framework & Foundations »](Jour-4/03-ai-fluency.md) | Anthropic Academy, environ 3 à 4 h, gratuit, avec évaluation finale et certificat. |
-| [Fin de journée : certificat n°2, fiche et restitution](Jour-4/04-fin-de-journee.md) | Certificat n°2, fiche « Points de vigilance pour un projet IA à la BCVS » et préparation de la restitution. |
 
 ## Pour aller plus loin
 

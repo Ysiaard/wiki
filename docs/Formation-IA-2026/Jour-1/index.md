@@ -8,4 +8,3 @@
 | [↳ Chapitre 1](01a-objectif-ia-chapitre-1.md) | Découvrez ce qu'est l'intelligence artificielle |
 | [↳ Chapitre 2](01b-objectif-ia-chapitre-2.md) | Identifiez les opportunités et les défis de l'intelligence artificielle |
 | [↳ Chapitre 3](01c-objectif-ia-chapitre-3.md) | Entrez au cœur d'un projet d'intelligence artificielle |
-| [Fin de journée : certificat n°1](02-fin-de-journee.md) | Obtenir le certificat de réussite « Objectif IA ». |
