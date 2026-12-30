@@ -1,0 +1,455 @@
+/* Ma palette : https://coolors.co/palette/780000-c1121f-fdf0d5-003049-669bbc (sans le crème)
+   Pour changer une couleur partout, change-la ici. */
+:root {
+  --bleu-fonce: #003049;
+  --bleu-clair: #669bbc;
+  --rouge: #c1121f;
+  --bordeaux: #780000;
+}
+
+/* Où vont les couleurs */
+:root > * {
+  --md-primary-fg-color: var(--bleu-fonce);     /* bandeau du haut */
+  --md-primary-fg-color--light: var(--bleu-clair);
+  --md-primary-fg-color--dark: var(--bleu-fonce);
+  --md-typeset-a-color: var(--bleu-fonce);      /* liens dans les pages */
+  --md-accent-fg-color: var(--rouge);           /* survol des liens et boutons */
+  --md-accent-fg-color--transparent: rgba(193, 18, 31, 0.1);
+  --md-footer-bg-color--dark: var(--bleu-fonce); /* bas de page */
+  --wiki-titre: var(--bleu-fonce);              /* titres des pages */
+}
+
+/* Liens : soulignés en bleu clair, pour bien les voir */
+.md-typeset a:not(.headerlink):not(.md-button) {
+  text-decoration: underline;
+  text-decoration-color: var(--bleu-clair);
+  text-underline-offset: 0.2em;
+}
+
+/* Titres foncés et en gras */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  color: var(--wiki-titre);
+  font-weight: 700;
+}
+
+/* Menu de gauche (ordinateur) : seulement les thèmes (Base IA et ML, LLM…), sans leurs sous-pages */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav[data-md-level="2"],
+  .md-nav--primary .md-nav__item--nested .md-nav__item--nested > .md-nav__container > label {
+    display: none;
+  }
+}
+
+/* Onglets du haut : bande bleu clair, page affichée en gras et soulignée */
+.md-tabs {
+  background-color: rgba(102, 155, 188, 0.25);
+  color: var(--wiki-titre);
+}
+.md-tabs__link {
+  opacity: 1;
+}
+.md-tabs__item--active {
+  box-shadow: inset 0 -0.2rem var(--rouge);
+}
+.md-tabs__item--active .md-tabs__link {
+  font-weight: 700;
+}
+
+/* Menu de gauche : page affichée en bleu foncé et en gras */
+.md-nav--primary .md-nav__item .md-nav__link--active {
+  color: var(--bleu-fonce);
+  font-weight: 700;
+}
+
+/* Page Salut : récaps à gauche, notes de cours à droite (une seule colonne sur téléphone) */
+@media screen and (min-width: 60em) {
+  .md-typeset .colonnes {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 2.5rem;
+  }
+  .md-typeset .colonnes > div {
+    min-width: 0;
+  }
+}
+
+/* Icône des récaps (menu et grand titre) */
+.md-nav--primary .md-nav__link > svg,
+.md-typeset h1 .twemoji {
+  color: var(--rouge);
+  fill: var(--rouge);
+}
+
+/* Titres de section : petit trait rouge dessous */
+.md-typeset h2::after {
+  content: "";
+  display: block;
+  width: 2.2rem;
+  height: 0.15rem;
+  margin-top: 0.25rem;
+  border-radius: 0.1rem;
+  background-color: var(--rouge);
+}
+
+/* Tableaux : ligne du haut en bleu foncé */
+.md-typeset table:not([class]) th {
+  background-color: var(--bleu-fonce);
+  color: white;
+}
+
+/* Encadrés : une couleur par type */
+/* À retenir, astuce */
+.md-typeset .admonition.success,
+.md-typeset details.success,
+.md-typeset .admonition.tip,
+.md-typeset details.tip {
+  border-color: var(--bleu-fonce);
+}
+.md-typeset .success > .admonition-title,
+.md-typeset .success > summary,
+.md-typeset .tip > .admonition-title,
+.md-typeset .tip > summary {
+  background-color: rgba(0, 48, 73, 0.13);
+}
+.md-typeset .success > .admonition-title::before,
+.md-typeset .success > summary::before,
+.md-typeset .tip > .admonition-title::before,
+.md-typeset .tip > summary::before {
+  background-color: var(--bleu-fonce);
+}
+/* Programme, info, exemple */
+.md-typeset .admonition.abstract,
+.md-typeset details.abstract,
+.md-typeset .admonition.info,
+.md-typeset details.info,
+.md-typeset .admonition.note,
+.md-typeset details.note,
+.md-typeset .admonition.example,
+.md-typeset details.example,
+.md-typeset .admonition.quote,
+.md-typeset details.quote {
+  border-color: var(--bleu-clair);
+}
+.md-typeset .abstract > .admonition-title,
+.md-typeset .abstract > summary,
+.md-typeset .info > .admonition-title,
+.md-typeset .info > summary,
+.md-typeset .note > .admonition-title,
+.md-typeset .note > summary,
+.md-typeset .example > .admonition-title,
+.md-typeset .example > summary,
+.md-typeset .quote > .admonition-title,
+.md-typeset .quote > summary {
+  background-color: rgba(102, 155, 188, 0.18);
+}
+.md-typeset .abstract > .admonition-title::before,
+.md-typeset .abstract > summary::before,
+.md-typeset .info > .admonition-title::before,
+.md-typeset .info > summary::before,
+.md-typeset .note > .admonition-title::before,
+.md-typeset .note > summary::before,
+.md-typeset .example > .admonition-title::before,
+.md-typeset .example > summary::before,
+.md-typeset .quote > .admonition-title::before,
+.md-typeset .quote > summary::before {
+  background-color: var(--bleu-clair);
+}
+/* Question */
+.md-typeset .admonition.question,
+.md-typeset details.question {
+  border-color: var(--bordeaux);
+}
+.md-typeset .question > .admonition-title,
+.md-typeset .question > summary {
+  background-color: rgba(120, 0, 0, 0.08);
+}
+.md-typeset .question > .admonition-title::before,
+.md-typeset .question > summary::before {
+  background-color: var(--bordeaux);
+}
+/* Attention */
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  border-color: var(--rouge);
+}
+.md-typeset .warning > .admonition-title,
+.md-typeset .warning > summary {
+  background-color: rgba(193, 18, 31, 0.1);
+}
+.md-typeset .warning > .admonition-title::before,
+.md-typeset .warning > summary::before {
+  background-color: var(--rouge);
+}
+
+/* Petite flèche des encadrés à ouvrir */
+.md-typeset details > summary::after {
+  background-color: var(--bleu-fonce);
+}
+
+/* Menu déroulant sous l'onglet Récap */
+.md-tabs {
+  position: relative;
+  overflow: visible;
+}
+.md-tabs__list {
+  contain: none;
+  overflow: visible;
+}
+.menu-deroulant {
+  position: relative;
+}
+.md-tabs__link svg {
+  margin: 0 0.15rem 0 0.25rem;
+  fill: var(--rouge);
+}
+.menu-deroulant__fleche {
+  align-self: center;
+  width: 0.3rem;
+  height: 0.3rem;
+  margin: -0.15rem 0 0 0.15rem;
+  border-right: 0.08rem solid;
+  border-bottom: 0.08rem solid;
+  transform: rotate(45deg);
+}
+.menu-deroulant__liste {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  visibility: hidden;
+  opacity: 0;
+  min-width: 13rem;
+  margin: 0;
+  padding: 0.3rem 0;
+  list-style: none;
+  background-color: white;
+  border-top: 0.1rem solid var(--rouge);
+  border-radius: 0 0 0.2rem 0.2rem;
+  box-shadow: var(--md-shadow-z2);
+  transition: opacity 0.15s, visibility 0.15s;
+}
+.menu-deroulant:hover .menu-deroulant__liste,
+.menu-deroulant:focus-within .menu-deroulant__liste {
+  visibility: visible;
+  opacity: 1;
+}
+.menu-deroulant__liste a {
+  display: block;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.7rem;
+  color: var(--bleu-fonce);
+}
+.menu-deroulant__liste a:hover,
+.menu-deroulant__liste a:focus {
+  background-color: rgba(102, 155, 188, 0.25);
+}
+.menu-deroulant__liste a[aria-current] {
+  font-weight: 700;
+}
+
+/* Pages Récap et pages en cartes de Formation IA 2026 (ordinateur) : le menu passe à droite */
+@media screen and (min-width: 76.25em) {
+  .page-recap .md-sidebar--primary,
+  body:has(.md-content .cartes) .md-sidebar--primary {
+    order: 2;
+  }
+  .page-recap .md-content > .md-content__inner,
+  body:has(.md-content .cartes) .md-content > .md-content__inner {
+    margin-left: 0;
+    margin-right: 1.2rem;
+  }
+}
+
+/* Icône de Formation IA 2026 et de ses thèmes (menu et grand titre) : bleu clair */
+.menu-formation .md-tabs__link svg,
+.md-nav--primary .md-nav__container > .md-nav__link > svg,
+.md-typeset h1 .twemoji.icone-formation {
+  color: var(--bleu-clair);
+  fill: var(--bleu-clair);
+}
+
+/* Cartes (page Formation IA 2026) : elles se rangent toutes seules selon la place */
+.md-typeset .cartes > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.md-typeset .cartes > ul > li {
+  flex: 1 1 13rem;
+  margin: 0;
+  padding: 0.8rem 1rem;
+  border: 0.05rem solid rgba(102, 155, 188, 0.5);
+  border-top: 0.2rem solid var(--bleu-fonce);
+  border-radius: 0.2rem;
+  transition: box-shadow 0.15s, border-top-color 0.15s;
+}
+.md-typeset .cartes:not(.objectifs) > ul > li:hover {
+  border-top-color: var(--rouge);
+  box-shadow: var(--md-shadow-z2);
+}
+.md-typeset .cartes > ul > li > p {
+  margin: 0 0 0.5rem;
+  font-size: 0.72rem;
+}
+.md-typeset .cartes > ul > li > p:first-child {
+  font-size: 0.85rem;
+  color: var(--bleu-fonce);
+}
+.md-typeset .cartes li strong a:not(.headerlink):not(.md-button) {
+  text-decoration: none;
+}
+.md-typeset .cartes li strong a:not(.headerlink):not(.md-button):hover {
+  text-decoration: underline;
+}
+.md-typeset .cartes li ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.md-typeset .cartes li ul li {
+  margin: 0 0 0.25rem;
+  font-size: 0.7rem;
+}
+
+/* Petits blocs des objectifs : fond bleu clair, sans bordure */
+.md-typeset .cartes.objectifs > ul > li {
+  flex-basis: 9rem;
+  border: 0;
+  background-color: rgba(102, 155, 188, 0.18);
+}
+.md-typeset .cartes.objectifs > ul > li > p:first-child {
+  font-size: 0.75rem;
+}
+.md-typeset .cartes.objectifs > ul > li > p:last-child {
+  margin: 0;
+  font-size: 0.65rem;
+}
+
+/* Espace entre deux groupes de cartes */
+.md-typeset .cartes + .cartes {
+  margin-top: 1.2rem;
+}
+
+/* Liens externes (hors de mon wiki) : petite icône après le texte */
+.md-content a[href^="http"]:not([href*="ysiaard.github.io/wiki"]):not(:has(img))::after {
+  content: "";
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  margin-left: 0.25em;
+  vertical-align: -0.05em;
+  background-color: var(--rouge);
+  -webkit-mask: var(--icone-externe) center / contain no-repeat;
+  mask: var(--icone-externe) center / contain no-repeat;
+}
+:root {
+  --icone-externe: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3m-2 16H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2z"/></svg>');
+}
+
+/* Icône du glossaire (menu et grand titre) : bleu foncé */
+.menu-glossaire .md-tabs__link svg,
+.md-typeset h1 .twemoji.icone-glossaire {
+  color: var(--bleu-fonce);
+  fill: var(--bleu-fonce);
+}
+
+/* Crayon de la page Exercice pratique (menu et grand titre) : rouge foncé */
+.md-nav--primary .md-nav__container > .md-nav__link[href*="06-exercice-pratique"] > svg,
+body:has(h1 .icone-exercice) .md-nav--primary .md-nav__container > .md-nav__link--active > svg,
+.md-typeset h1 .twemoji.icone-exercice {
+  color: var(--bordeaux);
+  fill: var(--bordeaux);
+}
+
+/* Ampoule de la page Projets IA (menu et grand titre) : jaune */
+.md-nav--primary .md-nav__container > .md-nav__link[href*="07-projets-ia"] > svg,
+body:has(h1 .icone-projets) .md-nav--primary .md-nav__container > .md-nav__link--active > svg,
+.md-typeset h1 .twemoji.icone-projets {
+  color: #f2b705;
+  fill: #f2b705;
+}
+
+/* Petits liens raccourcis (page Exercice pratique) */
+.md-typeset .raccourcis p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.md-typeset .raccourcis a:not(.headerlink):not(.md-button) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--bleu-clair);
+  border-radius: 1rem;
+  color: var(--bleu-fonce);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.md-typeset .raccourcis a:not(.headerlink):not(.md-button):hover {
+  border-color: var(--rouge);
+  color: var(--rouge);
+}
+
+/* Image à gauche, tableaux à droite (page Exercice pratique) */
+.md-typeset .numero {
+  display: inline-block;
+  min-width: 1.5em;
+  height: 1.5em;
+  border-radius: 1em;
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.5em;
+  text-align: center;
+}
+.md-typeset .numero--a {
+  background-color: var(--bleu-fonce);
+}
+.md-typeset .numero--b {
+  background-color: var(--rouge);
+}
+@media screen and (min-width: 60em) {
+  .md-typeset .image-tableaux {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1.2rem;
+    align-items: start;
+  }
+  /* L'image reste visible pendant qu'on lit les tableaux */
+  .md-typeset .image-tableaux__image {
+    position: sticky;
+    top: 4rem;
+  }
+  .md-typeset .image-tableaux__textes .partie-a .md-typeset__scrollwrap {
+    margin-top: 0;
+  }
+}
+.md-typeset .image-tableaux__textes .md-typeset__table,
+.md-typeset .image-tableaux__textes table:not([class]) {
+  display: table;
+  width: 100%;
+}
+.md-typeset .partie-b table:not([class]) th {
+  background-color: var(--rouge);
+}
+.md-typeset .numero--c {
+  background-color: var(--bordeaux);
+}
+.md-typeset .partie-c table:not([class]) th {
+  background-color: var(--bordeaux);
+}
+.md-typeset .reglage {
+  color: #555;
+}
+/* Page sans menu à droite : aligner le contenu avec le fil d'Ariane */
+@media screen and (min-width: 76.25em) {
+  body:has(.md-sidebar--primary[hidden]) .md-content > .md-content__inner:is(:has(.cartes), :has(h1 .icone-projets)) {
+    margin-left: 1.2rem;
+  }
+}

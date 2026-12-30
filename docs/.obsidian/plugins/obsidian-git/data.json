@@ -1,0 +1,10 @@
+{
+  "autoPullOnBoot": true,
+  "autoPullInterval": 10,
+  "autoSaveInterval": 0,
+  "autoPushInterval": 0,
+  "autoBackupAfterFileChange": false,
+  "disablePush": true,
+  "syncMethod": "merge",
+  "showStatusBar": true
+}

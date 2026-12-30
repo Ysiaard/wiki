@@ -1,0 +1,6 @@
+.venv/
+site/
+.DS_Store
+**/.obsidian/workspace*.json
+.claude/
+*.bkp

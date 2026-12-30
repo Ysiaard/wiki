@@ -1,0 +1,36 @@
+{#- Copie des onglets de Material 9.7.7, avec les icônes et un menu déroulant sous « Récap » et « Formation IA 2026 » en plus -#}
+{% import "partials/tabs-item.html" as item with context %}
+<nav class="md-tabs" aria-label="{{ lang.t('tabs') }}" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      {% for nav_item in nav.items %}
+        {% if nav_item.title == "Récap" and nav_item.children %}
+          <li class="md-tabs__item menu-deroulant{% if nav_item.active %} md-tabs__item--active{% endif %}">
+            <a href="{{ (nav_item.children | first).url | url }}" class="md-tabs__link">Récap{% include ".icons/material/file-document-check.svg" %}<span class="menu-deroulant__fleche" aria-hidden="true"></span></a>
+            <ul class="menu-deroulant__liste">
+              {% for page_recap in nav_item.children if not page_recap.is_index %}
+                <li><a href="{{ page_recap.url | url }}"{% if page_recap.active %} aria-current="page"{% endif %}>{{ page_recap.title }}</a></li>
+              {% endfor %}
+            </ul>
+          </li>
+        {% elif nav_item.title == "Formation IA 2026" and nav_item.children %}
+          <li class="md-tabs__item menu-deroulant menu-formation{% if nav_item.active %} md-tabs__item--active{% endif %}">
+            <a href="{{ (nav_item.children | first).url | url }}" class="md-tabs__link">Formation IA 2026{% include ".icons/material/bookmark-check.svg" %}<span class="menu-deroulant__fleche" aria-hidden="true"></span></a>
+            <ul class="menu-deroulant__liste">
+              {% for theme in nav_item.children if theme.is_section %}
+                {% set accueil = theme.children | first %}
+                <li><a href="{{ accueil.url | url }}"{% if theme.active %} aria-current="{{ 'page' if accueil.active else 'true' }}"{% endif %}>{{ theme.title }}</a></li>
+              {% endfor %}
+            </ul>
+          </li>
+        {% elif nav_item.title == "Glossaire" %}
+          <li class="md-tabs__item menu-glossaire{% if nav_item.active %} md-tabs__item--active{% endif %}">
+            <a href="{{ nav_item.url | url }}" class="md-tabs__link">Glossaire{% include ".icons/material/book-open-variant.svg" %}</a>
+          </li>
+        {% else %}
+          {{ item.render(nav_item) }}
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </div>
+</nav>

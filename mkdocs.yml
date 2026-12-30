@@ -1,0 +1,51 @@
+site_name: Wiki - Daisy
+site_description: Mes notes et supports de formation
+# Remplace par ton adresse GitHub Pages une fois le dépôt créé :
+# site_url: https://TON-PSEUDO.github.io/wiki/
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: fr
+  logo: images/logo.png
+  favicon: images/logo.png
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.path
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    scheme: default
+    primary: custom
+    accent: custom
+
+# Pages hors du menu (le guide s'ouvre avec le bouton (i) en haut à droite)
+not_in_nav: |
+  /guide.md
+
+hooks:
+  - hooks/menu.py
+
+plugins:
+  - search:
+      lang: fr
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/extra.css
